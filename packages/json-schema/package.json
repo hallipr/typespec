@@ -64,13 +64,13 @@
     "@typespec/tspd": "workspace:~",
     "@vitest/coverage-v8": "^1.4.0",
     "@vitest/ui": "^1.4.0",
-    "ajv": "~8.12.0",
+    "ajv": "~8.18.0",
     "ajv-formats": "~2.1.1",
     "c8": "^9.1.0",
     "eslint": "^8.57.0",
     "rimraf": "~5.0.5",
     "typescript": "~5.4.2",
-    "vitest": "^1.4.0"
+    "vitest": "^1.6.1"
   },
   "dependencies": {
     "yaml": "~2.4.1"
