@@ -50,7 +50,7 @@
     "@rollup/plugin-virtual": "~3.0.2",
     "@typespec/compiler": "workspace:~",
     "picocolors": "~1.0.0",
-    "rollup": "~4.13.0",
+    "rollup": "~4.59.0",
     "yargs": "~17.7.2"
   },
   "devDependencies": {
@@ -63,7 +63,7 @@
     "eslint": "^8.57.0",
     "rimraf": "~5.0.5",
     "typescript": "~5.4.2",
-    "vite": "^5.1.6",
-    "vitest": "^1.4.0"
+    "vite": "^5.4.21",
+    "vitest": "^1.6.1"
   }
 }
